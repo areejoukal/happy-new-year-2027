@@ -1,21 +1,61 @@
+<!--
+  Happy New Year 2027 greeting landing page
+  Author: areejoukal
+  Areej Oukal | Full Stack Developer
+  Website: https://areej.is-a.dev/
+  Repository: https://github.com/areejoukal/happy-new-year-2027
+-->
 <!doctype html>
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <meta name="description" content="كل عام وانتم بخير بمناسبة العام الجديد 2027. تهنئة بسيطة من أريج عوكل، Full Stack Developer." />
+    <meta name="author" content="areejoukal" />
+    <meta name="creator" content="Areej Oukal" />
+    <meta name="publisher" content="Areej Oukal" />
+    <meta name="description" content="تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer. سنة جديدة على الباب، وكل عام وانتم واهلكم بخير." />
+    <meta name="theme-color" content="#6e1f3a" />
+    <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ar_AR" />
     <meta property="og:locale:alternate" content="en_US" />
-    <meta property="og:title" content="سنة جديدة على الباب | أريج عوكل" />
-    <meta property="og:description" content="كل عام وانتم بخير بمناسبة العام الجديد 2027. تهنئة بسيطة من أريج عوكل، Full Stack Developer." />
+    <meta property="og:title" content="تهنئة رأس السنة 2027 | أريج عوكل" />
+    <meta property="og:description" content="تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer. سنة جديدة على الباب، وكل عام وانتم واهلكم بخير." />
     <meta property="og:url" content="https://areejoukal.github.io/happy-new-year-2027/" />
-    <meta property="og:site_name" content="أريج عوكل" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="سنة جديدة على الباب | أريج عوكل" />
-    <meta name="twitter:description" content="كل عام وانتم بخير بمناسبة العام الجديد 2027. تهنئة بسيطة من أريج عوكل، Full Stack Developer." />
+    <meta property="og:site_name" content="أريج عوكل | Full Stack Developer" />
+    <meta property="og:image" content="https://areejoukal.github.io/happy-new-year-2027/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="تهنئة رأس السنة 2027 | أريج عوكل" />
+    <meta name="twitter:description" content="تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer. سنة جديدة على الباب، وكل عام وانتم واهلكم بخير." />
     <meta name="twitter:url" content="https://areejoukal.github.io/happy-new-year-2027/" />
+    <meta name="twitter:image" content="https://areejoukal.github.io/happy-new-year-2027/og-image.png" />
+    <meta name="twitter:image:alt" content="تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "تهنئة رأس السنة 2027 | أريج عوكل",
+        "description": "تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer. سنة جديدة على الباب، وكل عام وانتم واهلكم بخير.",
+        "url": "https://areejoukal.github.io/happy-new-year-2027/",
+        "inLanguage": ["ar", "en"],
+        "author": {
+          "@type": "Person",
+          "name": "Areej Oukal",
+          "alternateName": "areejoukal",
+          "jobTitle": "Full Stack Developer",
+          "url": "https://areej.is-a.dev/",
+          "sameAs": [
+            "https://github.com/areejoukal",
+            "https://www.linkedin.com/in/areejoukal/"
+          ]
+        }
+      }
+    </script>
     <link rel="canonical" href="https://areejoukal.github.io/happy-new-year-2027/" />
     <link rel="icon" href="data:," />
     <title>تهنئة رأس السنة 2027 | أريج عوكل</title>
@@ -26,6 +66,7 @@
       rel="stylesheet"
     />
     <style>
+      /* Happy New Year 2027 greeting — Author: areejoukal (Areej Oukal) */
       :root {
         --burgundy: #6e1f3a;
         --burgundy-deep: #57182d;
@@ -52,6 +93,7 @@
         overflow-x: hidden;
       }
       button, a { -webkit-tap-highlight-color: transparent; }
+      ::selection { background: var(--burgundy); color: #ffffff; }
       button { min-height: 2.75rem; font: inherit; cursor: pointer; }
       :focus-visible {
         outline: 3px solid var(--burgundy-soft);
@@ -87,6 +129,8 @@
         justify-content: space-between;
         gap: 1rem;
         flex-wrap: wrap;
+        padding-bottom: 1.05rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.22);
       }
       .identity {
         font-weight: 600;
@@ -224,8 +268,9 @@
       }
       .unit {
         background: var(--paper);
-        border-radius: 16px;
-        box-shadow: inset 0 5px 0 var(--burgundy-soft);
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 18px;
+        box-shadow: inset 0 5px 0 var(--burgundy-soft), 0 14px 28px rgba(42, 8, 20, 0.22);
         padding: 1.1rem 0.35rem 0.85rem;
       }
       .unit .num {
@@ -247,7 +292,8 @@
         max-width: 680px;
         margin: 0 auto;
         background: var(--paper);
-        border-radius: 16px;
+        border-radius: 18px;
+        box-shadow: 0 14px 28px rgba(42, 8, 20, 0.22);
         padding: 1.6rem 1.25rem;
       }
       .celebrate.show { display: block; }
@@ -266,8 +312,9 @@
         margin: 0.4rem auto 0;
         background: var(--paper);
         border: 1px solid var(--line);
-        border-radius: 22px;
-        padding: 1.9rem 1.4rem 1.6rem;
+        border-radius: 24px;
+        box-shadow: 0 18px 40px rgba(87, 24, 45, 0.08);
+        padding: 2.1rem 1.5rem 1.8rem;
       }
       .share-card h2 {
         font-size: clamp(1.3rem, 4vw, 1.55rem);
@@ -320,6 +367,42 @@
       .share-btn:active { transform: translateY(0) scale(0.96); box-shadow: none; }
       .share-btn[hidden] { display: none; }
 
+      .insta-block {
+        margin-top: 1.6rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--line);
+      }
+      .insta-note {
+        margin: 0 auto 1rem;
+        max-width: 46ch;
+        color: var(--ink-soft);
+        font-size: 0.98rem;
+      }
+      .insta-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        width: 100%;
+        max-width: 420px;
+        min-height: 3.4rem;
+        padding: 0.65rem 1.2rem;
+        border-radius: 14px;
+        border: 1.5px solid var(--burgundy);
+        background: var(--burgundy);
+        color: #ffffff;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: background-color 0.2s ease, transform 0.22s ease, box-shadow 0.22s ease;
+      }
+      .insta-btn svg { width: 20px; height: 20px; flex: none; }
+      .insta-btn:hover {
+        background: var(--burgundy-deep);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 22px rgba(87, 24, 45, 0.22);
+      }
+      .insta-btn:active { transform: translateY(0) scale(0.97); box-shadow: none; }
+
       .actions {
         display: flex;
         flex-wrap: wrap;
@@ -350,11 +433,40 @@
       .btn-ghost:active { transform: scale(0.96); }
 
       footer {
+        max-width: 880px;
+        margin: 0 auto;
         text-align: center;
-        padding: 2.6rem 1.25rem 2.2rem;
+        padding: 2.6rem 1.25rem 2.4rem;
         color: var(--gray);
         font-size: 0.94rem;
       }
+      footer .foot-rule {
+        width: 44px;
+        height: 3px;
+        border-radius: 2px;
+        background: var(--burgundy);
+        margin: 0 auto 1.15rem;
+      }
+      footer .foot-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.35rem 1.4rem;
+        margin-top: 0.55rem;
+      }
+      footer .foot-links a {
+        color: var(--burgundy);
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 0.84rem;
+        font-weight: 500;
+        text-decoration: none;
+        direction: ltr;
+        unicode-bidi: embed;
+        border-bottom: 1px solid var(--burgundy-pale);
+        padding-bottom: 1px;
+        transition: color 0.2s ease, border-color 0.2s ease;
+      }
+      footer .foot-links a:hover { color: var(--burgundy-deep); border-bottom-color: var(--burgundy-soft); }
       footer .sign { color: var(--ink-soft); font-weight: 600; }
       footer .sign .role {
         font-family: "IBM Plex Mono", monospace;
@@ -578,6 +690,14 @@
             <span data-i18n="moreOptions">خيارات اخرى</span>
           </button>
         </div>
+
+        <div class="insta-block">
+          <p class="insta-note" data-i18n="instaNote">للنشر على انستقرام، انسخ الكابشن وحط الرابط في البايو</p>
+          <button type="button" class="insta-btn" id="instaCaptionBtn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>
+            <span data-i18n="instaBtn">نسخ كابشن انستقرام</span>
+          </button>
+        </div>
       </section>
 
       <div class="actions">
@@ -589,13 +709,19 @@
     </main>
 
     <footer>
+      <div class="foot-rule" aria-hidden="true"></div>
       <p class="sign"><span data-i18n="name">أريج عوكل</span> <span aria-hidden="true">|</span> <span class="role">Full Stack Developer</span></p>
       <p data-i18n="footer">كل عام وانتم واهلكم بخير</p>
+      <nav class="foot-links" aria-label="Areej Oukal links">
+        <a href="https://areej.is-a.dev/" target="_blank" rel="noopener noreferrer">areej.is-a.dev</a>
+        <a href="https://github.com/areejoukal/happy-new-year-2027" target="_blank" rel="noopener noreferrer">github.com/areejoukal/happy-new-year-2027</a>
+      </nav>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script>
+      /* Happy New Year 2027 greeting — Author: areejoukal (Areej Oukal) */
       (function () {
         var STRINGS = {
           ar: {
@@ -624,8 +750,12 @@
             footer: "كل عام وانتم واهلكم بخير",
             copied: "تم نسخ الرابط، شاركه مع من تحب",
             copyFail: "تعذر نسخ الرابط، جرب مرة اخرى",
-            shareTitle: "سنة جديدة على الباب",
-            shortText: "كل عام وانتم بخير بمناسبة العام الجديد 2027. تهنئة بسيطة من أريج عوكل، Full Stack Developer."
+            instaNote: "للنشر على انستقرام، انسخ الكابشن وحط الرابط في البايو",
+            instaBtn: "نسخ كابشن انستقرام",
+            instaCopied: "تم نسخ كابشن انستقرام، الصقه في منشورك",
+            instaCaption: "سنة جديدة على الباب\n\nقبل ما تخلص 2026، حبيت اقول شكرا لكل شخص تابع شغلي وشجعني. عملت صفحة تهنئة بسيطة فيها عد تنازلي لبداية 2027، وتقدر تشاركها على صفحتك. الرابط في البايو.\n\nكل عام وانتم واهلكم بخير.\n\nأريج عوكل | Full Stack Developer\nhttps://areejoukal.github.io/happy-new-year-2027/\n#HappyNewYear2027 #NewYear2027 #FullStackDeveloper #WebDevelopment #LandingPage",
+            shareTitle: "تهنئة رأس السنة 2027 | أريج عوكل",
+            shortText: "تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer. سنة جديدة على الباب، وكل عام وانتم واهلكم بخير."
           },
           en: {
             lang: "en", dir: "ltr",
@@ -653,8 +783,12 @@
             footer: "Happy New Year to you and your family",
             copied: "Link copied. Share it with someone you care about",
             copyFail: "The link could not be copied, please try again",
-            shareTitle: "A new year is almost here",
-            shortText: "Happy New Year 2027. A simple greeting from Areej Oukal, Full Stack Developer."
+            instaNote: "For Instagram, copy the caption and put the link in your bio.",
+            instaBtn: "Copy Instagram caption",
+            instaCopied: "Instagram caption copied. Paste it into your post",
+            instaCaption: "A new year is almost here\n\nBefore 2026 ends, I just want to say thank you to everyone who followed my work and encouraged me. I made a simple greeting page with a countdown to 2027, and you can share it on your page. Link in bio.\n\nHappy New Year to you and your family.\n\nAreej Oukal | Full Stack Developer\nhttps://areejoukal.github.io/happy-new-year-2027/\n#HappyNewYear2027 #NewYear2027 #FullStackDeveloper #WebDevelopment #LandingPage",
+            shareTitle: "Happy New Year 2027 | Areej Oukal",
+            shortText: "Happy New Year 2027 greeting from Areej Oukal, Full Stack Developer. A new year is almost here, and I wish you and your family a happy new year."
           }
         };
 
@@ -781,6 +915,15 @@
           burst(50);
           copyText(PAGE_URL).then(
             function () { showToast(s.copied); },
+            function () { showToast(s.copyFail); }
+          );
+        });
+
+        document.getElementById("instaCaptionBtn").addEventListener("click", function () {
+          var s = STRINGS[current];
+          burst(50);
+          copyText(s.instaCaption).then(
+            function () { showToast(s.instaCopied); },
             function () { showToast(s.copyFail); }
           );
         });

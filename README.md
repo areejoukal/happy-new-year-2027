@@ -1,3 +1,9 @@
+<!--
+  Happy New Year 2027 greeting landing page
+  Author: areejoukal
+  Areej Oukal | Full Stack Developer
+-->
+
 # Happy New Year 2027
 
 صفحة تهنئة رأس السنة 2027 من أريج عوكل، Full Stack Developer.
@@ -14,14 +20,27 @@ https://areejoukal.github.io/happy-new-year-2027/
 - زخرفة 2027 كبيرة مع انيميشن نجوم وقصاصات
 - عد تنازلي حي لبداية 1 يناير 2027 بتوقيت الزائر
 - ازرار مشاركة على WhatsApp وFacebook وLinkedIn وX مع زر نسخ الرابط
+- صورة معاينة مشاركة فيها اسم أريج عوكل ولقبها، بعنوان ووصف واضحين عند لصق الرابط
+- زر نسخ كابشن انستقرام جاهز مع الهاشتاغات
+- صور جاهزة للنشر على انستقرام: منشور 1080×1080 وستوري 1080×1920
 - تصميم متجاوب للجوال والشاشات الكبيرة، مع احترام تقليل الحركة
+
+## ملفات الصور
+
+- `og-image.png` صورة معاينة المشاركة بمقاس 1200×630
+- `instagram-post-2027.png` منشور انستقرام بمقاس 1080×1080
+- `instagram-story-2027.png` ستوري انستقرام بمقاس 1080×1920
+- `make_share_images.py` سكربت توليد الصور، ويشتغل تلقائيا عبر GitHub Actions عند تعديله
 
 ## التقنية
 
-HTML وCSS وJavaScript في ملف واحد `index.html`، بدون مكتبات ثقيلة، ومنشورة على GitHub Pages.
+HTML وCSS وJavaScript في ملف واحد `index.html`، بدون مكتبات ثقيلة، ومنشورة على GitHub Pages. صور المشاركة تتولد بسكربت Python مع Pillow.
 
-## صاحبة الصفحة
+## المؤلف
+
+Author: areejoukal
 
 أريج عوكل | Full Stack Developer
 
-https://areej.is-a.dev/
+- الموقع: https://areej.is-a.dev/
+- GitHub: https://github.com/areejoukal
